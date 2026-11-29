@@ -1,7 +1,7 @@
 {
-  "installer_url": "https://github.com/qxxless/safina-browser-downloads/releases/download/v0.7.7/Safina-Setup-0.7.7-x64.exe",
-  "sha256": "6d4a5db4cc9ff561dad3631edd826c701784d9617b9007afa5dbc6e44aadd0ef",
-  "version": "0.7.7",
-  "size_bytes": 5130624,
-  "signature": "fO5e/Kt8d8VoCilF0Zbe/BNCCciNFnETrTNUpzPtCABGeLp/lJFe7KSQ0eh9cUExGepDAmBxwN35bIzIyHfbCw=="
+  "version": "0.7.8",
+  "size_bytes": 5131721,
+  "installer_url": "https://github.com/qxxless/safina-browser-downloads/releases/download/v0.7.8/Safina-Setup-0.7.8-x64.exe",
+  "sha256": "29be44be638c5830a53e9413d013aee398e29f6a4a29712f5087770a35f2ccbd",
+  "signature": "O+A4XWWim/SCwcaXPCnKwxkehI1UDaufgAa59Xd/KmfIqwImDmXAIIFSQNEDN0WVQJ366p1dCg683E4rk2oHCA=="
 }
